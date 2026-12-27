@@ -1,0 +1,8 @@
+# Track the GitHub Actions actually used by this repository.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
