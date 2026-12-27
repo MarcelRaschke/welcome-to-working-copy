@@ -1,0 +1,9 @@
+documentation:
+  - changed-files:
+      - any-glob-to-any-file: ['**/*.md']
+dependency:
+  - changed-files:
+      - any-glob-to-any-file: ['.github/dependabot*.yml', 'renovate.json']
+ci:
+  - changed-files:
+      - any-glob-to-any-file: ['.github/workflows/**', '.github/labeler.yml']
